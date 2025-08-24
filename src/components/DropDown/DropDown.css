@@ -1,0 +1,50 @@
+.allContainer,
+.customDropDown {
+	border-radius: 28px;
+	color: white;
+	padding: 2vh;
+	background-color: #303030;
+	border-bottom: 1px #e1e1e1;
+	box-shadow: 0 1px 0 #e1e1e1;
+}
+.allContainer:hover {
+	background-color: #ff4e00 !important;
+	transition: all 0.3s ease-in-out;
+}
+.customDropDown {
+	width: 13.5em;
+	white-space: nowrap;
+	font-family: "Manrope";
+	position: relative;
+}
+.options {
+	position: absolute;
+	left: 0;
+	top: 100%;
+	background-color: #303030;
+	border-radius: 8px;
+	min-width: 100%;
+	z-index: 1;
+	overflow-y: scroll;
+	height: 10em;
+	overflow-x: hidden;
+	transform: translateY(6px);
+	transition: all 0.2s ease-in-out;
+	scrollbar-color: black;
+}
+
+.customDropDown:hover {
+	background-color: black;
+	color: white;
+	box-shadow: 0 2px 0 #ff4e00;
+	transition: all 0.2s ease-in-out;
+}
+.option-item {
+	padding-inline: 1vh;
+	color: white;
+	line-height: 47px;
+}
+.customDropDownHeight {
+	height: 15em;
+	transition: all 0.5s ease-in-out;
+}

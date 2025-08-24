@@ -1,0 +1,37 @@
+.image_wrapper {
+	overflow: hidden;
+	border-radius: 10px;
+	position: relative;
+}
+.image_wrapper img {
+	width: 100%;
+	max-height: 20vh;
+	object-fit: cover;
+	transition: transform 0.4s ease-in-out;
+	cursor: pointer;
+}
+.image_wrapper img:hover {
+	transform: scale(1.12);
+}
+
+.image_section h6 {
+	font-size: 17px;
+	color: white;
+	margin: 1vh 0 0;
+}
+
+.image_section h2 {
+	font-size: 28px;
+	color: white;
+	margin: 0.5vh 0 0;
+}
+.image_section span {
+	position: absolute;
+	background-color: #1c397b;
+	left: 15px;
+	bottom: 10%;
+	color: white;
+	border-radius: 30px;
+	padding: 12px;
+	font-size: 12px;
+}

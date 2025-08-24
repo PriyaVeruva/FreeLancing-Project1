@@ -1,0 +1,28 @@
+.header_container {
+	padding: 2vh;
+	background-color: #232940;
+	font-size: 20px;
+	display: flex;
+	align-items: center;
+	gap: 30px;
+	cursor: pointer;
+	justify-content: center;
+	text-transform: uppercase;
+	letter-spacing: 0.7px;
+	transition: 0.5s ease-in-out;
+	position: sticky;
+	top: 0;
+}
+.header_container:hover {
+	background-color: white;
+}
+.header_container:hover a {
+	color: black;
+}
+a {
+	text-decoration: none;
+	color: white;
+}
+.header_container:hover a:hover {
+	color: #f57033;
+}

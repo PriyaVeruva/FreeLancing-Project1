@@ -1,0 +1,83 @@
+.bg_img_content {
+	max-width: 40%;
+	padding: 15vh;
+	font: normal normal normal 13px/18px "IBMPlexMono-Medium";
+}
+
+.form_container h2 {
+	font-size: 48px;
+}
+.form_container {
+	width: 60%;
+	padding: 3vh;
+}
+.form_section {
+	padding: 3vh;
+	display: grid;
+	grid-template-rows: 1fr 1fr;
+	grid-template-columns: 1fr 1fr;
+	grid-gap: 30px;
+}
+
+input {
+	border-radius: 28px;
+	color: white;
+	padding: 2vh;
+	background-color: #303030;
+	border: none;
+}
+input:hover {
+	transition: all 0.3s ease-in-out;
+	border-bottom: 1px #ff4e00;
+	box-shadow: 0 1px 0 #ff4e00;
+	border: none;
+	background-color: white !important;
+}
+input:focus {
+	border: none;
+	outline: none;
+	color: black;
+}
+.get_our_new_text {
+	font: normal normal normal 28px/28px "IBMPlexMono-Medium";
+}
+.services p {
+	font-size: 18px;
+	margin-bottom: 20px;
+}
+.customDropDown {
+	cursor: pointer;
+}
+.customDropDown:hover {
+	background-color: white;
+	color: black;
+}
+.checkbox_form {
+	display: flex;
+	align-items: center;
+	padding-inline: 1vh;
+}
+.checkbox_form input {
+	width: auto;
+}
+.btn_section {
+	display: flex;
+	justify-content: flex-end;
+}
+.btn_section button {
+	background-color: #ff4e00;
+}
+.services {
+	padding: 3vh;
+}
+.services .customDropDown {
+	width: 50%;
+}
+.form_section div {
+	display: flex;
+	flex-direction: column;
+}
+.form_section span {
+	margin: 10px;
+	color: red;
+}
